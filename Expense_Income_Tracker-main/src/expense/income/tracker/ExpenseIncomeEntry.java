@@ -14,7 +14,7 @@ public class ExpenseIncomeEntry {
         this.amount = amount;
         this.type = type;
     }
-
+// Checking automation git PR comment feature
     public String getDate(){ return date;}
     public String getDescription(){ return description;}
     public double getAmount(){ return amount;}
